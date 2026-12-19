@@ -14,11 +14,11 @@
 <meta property="og:title" content="Packaging, Logo &amp; Brand Identity Design | GraphAdda Studio">
 <meta property="og:description" content="GraphAdda Studio creates premium packaging, distinctive logos and visual identities for businesses worldwide. Explore our portfolio and discuss your project.">
 <meta property="og:url" content="https://graphadda.github.io/">
-<meta property="og:image" content="https://graphadda.github.io/hero.jpg.jpg">
+<meta property="og:image" content="https://graphadda.github.io/assets/portfolio/reframe-haircare.webp">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Packaging, Logo &amp; Brand Identity Design | GraphAdda Studio">
 <meta name="twitter:description" content="GraphAdda Studio creates premium packaging, distinctive logos and visual identities for businesses worldwide. Explore our portfolio and discuss your project.">
-<meta name="twitter:image" content="https://graphadda.github.io/hero.jpg.jpg">
+<meta name="twitter:image" content="https://graphadda.github.io/assets/portfolio/reframe-haircare.webp">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -30,7 +30,11 @@
       "url": "https://graphadda.github.io/",
       "logo": "https://graphadda.github.io/logo.png.png",
       "email": "graphadda@gmail.com",
-      "description": "Creative design studio specialising in packaging design, logo design and visual identity."
+      "description": "Creative design studio specialising in packaging design, logo design and visual identity.",
+      "sameAs": [
+        "https://www.linkedin.com/in/murad-mazharul-548856449/",
+        "https://www.instagram.com/graphaddastudio/"
+      ]
     },
     {
       "@type": "WebSite",
@@ -1013,6 +1017,18 @@ footer {
   font-weight: 700;
 }
 </style>
+<style>
+/* Portfolio refresh: retain the original GraphAdda identity and layout. */
+.ga-hero-visual{position:relative;overflow:hidden;background:#eae4db!important;min-height:390px;border-radius:0 0 0 8px;}
+.ga-hero-visual>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;}
+.ga-service-art{display:flex;align-items:center;justify-content:center;overflow:hidden;background:#f6f3ed!important;aspect-ratio:1.46/1;}
+.ga-service-art>img{width:100%;height:100%;object-fit:contain;}
+.ga-portfolio-art{display:flex;align-items:center;justify-content:center;overflow:hidden;background:#f8f6f2!important;aspect-ratio:1/1;border:1px solid #e4eaed;border-radius:6px;}
+.ga-portfolio-art>img{width:100%;height:100%;object-fit:contain;}
+.socials{flex-wrap:wrap;}
+.socials a[aria-label="LinkedIn"],.socials a[aria-label="Instagram"]{font-size:12px;}
+@media(max-width:650px){.ga-hero-visual{min-height:0;height:auto;aspect-ratio:4/3;border-radius:6px;}.ga-service-art{aspect-ratio:1.46/1;}.ga-portfolio-art{aspect-ratio:1/1;}}
+</style>
 </head>
 
 <body>
@@ -1071,13 +1087,8 @@ footer {
       <a href="#portfolio" class="btn">EXPLORE OUR WORK <span>→</span></a>
     </div>
 
-    <!-- HERO IMAGE: ADD YOUR IMAGE URL LATER -->
-    <div class="hero-visual image-placeholder">
-      <div class="placeholder-content">
-        <strong>GraphAdda</strong>
-        <small>Hero Branding Image — Replace Later</small>
-      </div>
-    </div>
+    <!-- Featured GraphAdda portfolio artwork -->
+    <div class="hero-visual ga-hero-visual"><img src="/assets/portfolio/reframe-haircare.webp" alt="Reframe luxury haircare packaging with amber bottles and coordinated cartons" width="1000" height="750" class="ga-hero-art" loading="eager" decoding="async" fetchpriority="high"></div>
 
   </div>
 </section>
@@ -1099,12 +1110,7 @@ footer {
     <div class="service-cards">
 
       <article class="service-card">
-        <div class="service-image image-placeholder one">
-          <div class="placeholder-content">
-            <strong>PACKAGING</strong>
-            <small>Product presentation</small>
-          </div>
-        </div>
+        <div class="service-image ga-service-art"><img src="/assets/portfolio/choco-feast.avif" alt="Choco Feast burgundy and gold luxury chocolate gift packaging concept" width="800" height="534" class="ga-service-img" loading="lazy" decoding="async"></div>
         <div class="service-info">
           <div class="service-icon">⬡</div>
           <h3>Packaging Design</h3>
@@ -1114,12 +1120,7 @@ footer {
       </article>
 
       <article class="service-card">
-        <div class="service-image image-placeholder two">
-          <div class="placeholder-content">
-            <strong>BRAND MARK</strong>
-            <small>Memorable identities</small>
-          </div>
-        </div>
+        <div class="service-image ga-service-art"><img src="/assets/portfolio/doel-fragrance.webp" alt="DOEL fragrance identity with D and ampersand monogram and black perfume packaging" width="1000" height="670" class="ga-service-img" loading="lazy" decoding="async"></div>
         <div class="service-info">
           <div class="service-icon">◇</div>
           <h3>Logo Design</h3>
@@ -1129,12 +1130,7 @@ footer {
       </article>
 
       <article class="service-card">
-        <div class="service-image image-placeholder three">
-          <div class="placeholder-content">
-            <strong>IDENTITY</strong>
-            <small>Complete brand system</small>
-          </div>
-        </div>
+        <div class="service-image ga-service-art"><img src="/assets/portfolio/jaz-cafe.webp" alt="JAZ Café brand identity board with logo, typography, colours and branded products" width="1000" height="750" class="ga-service-img" loading="lazy" decoding="async"></div>
         <div class="service-info">
           <div class="service-icon">▱</div>
           <h3>Visual Identity</h3>
@@ -1166,44 +1162,24 @@ logo design, product visualization and brand identity.
 
     <div class="portfolio-grid">
 
-      <a class="portfolio-card" href="https://contra.com/murad_mazharul_cvf2vr5h/work?r=murad_mazharul_cvf2vr5h"
-         target="_blank" rel="noopener">
-        <div class="portfolio-image image-placeholder p1">
-          <div class="placeholder-content">
-            <strong>BOTANICAL</strong>
-          </div>
-        </div>
-       <p>S0LE — Luxury Fragrance <span>→</span></p>
+      <a class="portfolio-card" href="https://contra.com/community/ZgixaHEL-luxury-fashion-branding-golden-orbit-vs" target="_blank" rel="noopener">
+        <div class="portfolio-image ga-portfolio-art"><img src="/assets/portfolio/m0h0l-fashion.avif" alt="M0H0L Golden Orbit luxury fashion editorial concept" width="800" height="999" class="ga-portfolio-img" loading="lazy" decoding="async"></div>
+        <p>M0H0L — Fashion Editorial <span aria-hidden="true">→</span></p>
       </a>
 
-      <a class="portfolio-card" href="https://contra.com/murad_mazharul_cvf2vr5h/work?r=murad_mazharul_cvf2vr5h"
-         target="_blank" rel="noopener">
-        <div class="portfolio-image image-placeholder p2">
-          <div class="placeholder-content">
-            <strong>LUXE</strong>
-          </div>
-        </div>
-        <p>nun — Luxury Packaging <span>→</span></p>
+      <a class="portfolio-card" href="https://contra.com/community/uaJX93pK-pawora-pet-food-packaging-concept-with" target="_blank" rel="noopener">
+        <div class="portfolio-image ga-portfolio-art"><img src="/assets/portfolio/pawora-pet-food.avif" alt="PAWORA forest green and gold pet food packaging concept" width="800" height="715" class="ga-portfolio-img" loading="lazy" decoding="async"></div>
+        <p>PAWORA — Pet Food Packaging <span aria-hidden="true">→</span></p>
       </a>
 
-      <a class="portfolio-card" href="https://contra.com/murad_mazharul_cvf2vr5h/work?r=murad_mazharul_cvf2vr5h"
-         target="_blank" rel="noopener">
-        <div class="portfolio-image image-placeholder p3">
-          <div class="placeholder-content">
-            <strong>PURE</strong>
-          </div>
-        </div>
-        <p>Nature Cat — Brand Identity <span>→</span></p>
+      <a class="portfolio-card" href="https://contra.com/community/woXH8PFI-two-premium-cookie-packaging-concepts-timeless" target="_blank" rel="noopener">
+        <div class="portfolio-image ga-portfolio-art"><img src="/assets/portfolio/crumble-cookies.avif" alt="Crumble cylindrical burgundy and gold premium cookie packaging concept" width="800" height="875" class="ga-portfolio-img" loading="lazy" decoding="async"></div>
+        <p>Crumble — Cookie Packaging <span aria-hidden="true">→</span></p>
       </a>
 
-      <a class="portfolio-card" href="https://contra.com/murad_mazharul_cvf2vr5h/work?r=murad_mazharul_cvf2vr5h"
-         target="_blank" rel="noopener">
-        <div class="portfolio-image image-placeholder p4">
-          <div class="placeholder-content">
-            <strong>ORIGEN</strong>
-          </div>
-        </div>
-        <p>fof — Skincare Packaging <span>→</span></p>
+      <a class="portfolio-card" href="https://contra.com/p/XXQUg3Yk-coffee-brand-identity-and-packaging-design" target="_blank" rel="noopener">
+        <div class="portfolio-image ga-portfolio-art"><img src="/assets/portfolio/btd-coffee.webp" alt="bTd Coffee green and cream coffee branding with bags, cups and cartons" width="1000" height="750" class="ga-portfolio-img" loading="lazy" decoding="async"></div>
+        <p>bTd — Coffee Brand Identity <span aria-hidden="true">→</span></p>
       </a>
 
     </div>
@@ -1273,6 +1249,8 @@ logo design, product visualization and brand identity.
     </div>
 
     <div class="socials">
+      <a href="https://www.linkedin.com/in/murad-mazharul-548856449/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">in</a>
+      <a href="https://www.instagram.com/graphaddastudio/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">IG</a>
       <a href="https://contra.com/murad_mazharul_cvf2vr5h/work?r=murad_mazharul_cvf2vr5h"
          target="_blank" rel="noopener" aria-label="Contra">C</a>
 
